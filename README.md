@@ -2,6 +2,8 @@
 
 This is your project's GitLab repository. You have **Maintainer** access — you can configure pipelines, manage project settings, and work freely within the repository.
 
+[Source code](https://gitlab.lnu.se/1dv613/student/pj222uc/workspace/bibliocat-api)
+
 ## What lives here
 
 This repository is the hub for your project. Use it to:
