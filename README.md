@@ -1,20 +1,7 @@
-# Your Project
+# BiblioCat API
 
-This is your project's GitLab repository. You have **Maintainer** access — you can configure pipelines, manage project settings, and work freely within the repository.
+BiblioCat API är ett backend API till biblioteksmjukvara-
 
-[Source code](https://gitlab.lnu.se/1dv613/student/pj222uc/workspace/bibliocat-api)
+[Source code](https://github.com/pj1401/bibliocat-api)
 
-## What lives here
-
-This repository is the hub for your project. Use it to:
-
-- Document your project in the **Wiki** (Plan → Wiki)
-- Track requirements in **Requirements Management** (Plan → Requirements)
-- Plan and track work in **Issues** and **Milestones** (Plan → Issues)
-- Set up your **CI/CD pipeline** via `.gitlab-ci.yml`
-
-If your project has multiple components (e.g. a frontend and a backend), consider creating separate repositories for each and using this one as the project hub.
-
----
-
-👉 **Replace this README with a description of your own project.**
+TODO: Länk till wiki
